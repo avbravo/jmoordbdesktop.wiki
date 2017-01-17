@@ -16,7 +16,7 @@ public class Continentes {
 
     private String continente;
 
-    **@Embedded**
+    ** **@Embedded** **
 
     private Planetas planetas;
 

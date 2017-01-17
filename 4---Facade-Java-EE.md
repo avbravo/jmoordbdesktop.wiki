@@ -35,7 +35,9 @@ import org.bson.Document;
 
 /** *
 
-@author avbravo */ @Stateless
+@author avbravo */
+
+ @Stateless
 
 public class PaisesFacade extends AbstractFacade {
 

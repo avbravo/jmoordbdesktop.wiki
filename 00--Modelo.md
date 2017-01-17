@@ -2,11 +2,11 @@
 
 ## Java Estandar Edition
 
-       DataBase                                  Data                         Controller        View
-{ MongoDB/OrientDB } ---- [ jmoordb ] ---[  {Entity} --{  Facade } ] --<>[ {Controller } --- { Vista }]  
+
+{ MongoDB/OrientDB } ---- [ jmoordb ] ---[  {Entity} --{  Facade } ] --<>[ {Controller } --- { View }]  
 
 
 ## Java Enterprise  Edition
 
-       DataBase                                  Data                         Controller        View
-{ MongoDB/OrientDB }---- [ jmoordb ] --- Data:[  {Servidor Java EE} --{  EJB } ] -[  {Entity} -- {  Facade } ] --<>[ {Controller } --- { Vista }]  
+
+{ MongoDB/OrientDB }---- [ jmoordb ] --- [  {Java EE Server} --{  EJB } ] -[  {Entity} -- {  Facade } ] --<>[ {Controller } --- { View }]  

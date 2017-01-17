@@ -66,10 +66,10 @@ Nota: Solo se almacena el valor del atributo relacionado, en el ejemplo idplanet
 
         "continente" : "America",
 
-        **"planetas" : {**
+        "planetas" : {
 
-                **"idplaneta" : "tr"**
+               "idplaneta" : "tr"
 
-        **}**
+        }
 
 }

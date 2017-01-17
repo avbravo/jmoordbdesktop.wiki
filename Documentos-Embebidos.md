@@ -1,8 +1,8 @@
 # Documentos Embebidos
 
-Un documento embebido es el que se almacena dentro de otro documento.
+Un documento embebido es el que se almacena dentro de otro documento, se especifica mediante la anotación  @Embedded, que generara el Document que sera almacenado dentro del documento principal.
 
-Usar la anotacion @Embedded
+
 
 @Getter
 
@@ -16,7 +16,7 @@ public class Continentes {
 
     private String continente;
 
-    @Embedded
+    **@Embedded**
 
     private Planetas planetas;
 

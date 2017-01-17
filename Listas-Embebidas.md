@@ -1,4 +1,4 @@
-# Listas Embebidos
+# Listas Embebidas
 
 Una lista embebida es una lista de documentos que se almacenan dentro de otro documento, se especifica mediante la anotación  @Embedded, que generara  un List<T> que sera almacenado dentro del documento principal.
 

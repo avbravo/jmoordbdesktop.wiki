@@ -11,7 +11,6 @@ Para la versión Standar Edition de Java definimos los Facade de manera sencilla
 
 * Implementar el método getMongoClient() donde se indicara el objeto de conexión MongoClient()
 
-  protected MongoClient getMongoClient() { } 
 
 
 **Ejemplo**

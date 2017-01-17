@@ -1,7 +1,11 @@
+Facade Java SE
+
+El facade permite la comunicación de las aplicaciones Java usando jmoordb con MongoDB/OrientDB
+
 Para la versión Standar Edition de Java definimos los Facade de manera sencilla
 
 Pasos:
-* En el constructor   invocar el método super(Clase.class,"coleccion","clase")
+* En el constructor   invocar el método super(Clase.class,"basedatos","coleccion")
 
   super(Pais.class, "mydatabase", "paises");
 

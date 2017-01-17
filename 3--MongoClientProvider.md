@@ -2,9 +2,9 @@
 
 Permite administrar la conexión a MongoDB mediante jmoordb sin necesidad de especificar JNDI.
 
-**Crear el Singleton MongoProvider**
 
-Permitira administrar las conexiones 
+
+
 
 import javax.annotation.PostConstruct;
 

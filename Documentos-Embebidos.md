@@ -25,15 +25,13 @@ public class Continentes {
 
 ## Controller
 
-   Continentes continentes = new Continentes();
+    Continentes continentes = new Continentes();
 
-   continentes.setIdcontinente("am");
+    continentes.setIdcontinente("am");
 
-   continentes.setContinente("America");
+    continentes.setContinente("America");
 
    
-//Se implementa buscando el Planeta en otro documento o creando uno nuevo
-
     Planetas planetas = new Planetas();
 
     planetas.setIdplaneta("tr");

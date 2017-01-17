@@ -39,9 +39,10 @@ import org.bson.Document;
 
 public class PaisesFacade extends AbstractFacade {
 
-   @EJB
+    @EJB
 
-   MongoClientProvider mongoClientProvider;
+    MongoClientProvider mongoClientProvider;
+
 
   @Override
 
@@ -50,6 +51,8 @@ public class PaisesFacade extends AbstractFacade {
       return mongoClientProvider.getMongoClient();
 
   }
+
+
 
   public PaisesFacade() {      
 

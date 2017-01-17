@@ -6,6 +6,8 @@ Permite administrar la conexión a MongoDB mediante jmoordb sin necesidad de esp
 
 
 
+
+
 import javax.annotation.PostConstruct;
 
 import javax.ejb.ConcurrencyManagement;

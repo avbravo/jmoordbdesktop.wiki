@@ -1,19 +1,39 @@
-Welcome to the jmoordb wiki!
+# jmoordb
+Java Mapper for MongoDB and OrientDB
 
-Jmoordb es un framework Java para MongoDB y OrientDB.
+Es un Framework para integrar MongoDB/OrientDB con las aplicaciones Java de una manera sencilla.
 
-Es la evolución de JGMongo + JMongo basado en JPA, con implementaciones avanzadas.
+Sintaxis similiar a JPA
 
-**Objetivos:**
+##Soporta
+ Documentos embebidos mediante la anotación @Embedded
 
-Modelo de desarrollo fácil, y sencillo* 
+  Documentos relacionados mediante la anotación @Referenced
 
+#Entity
+@Getter
 
+@Setter
 
-##  Soporte de Anotaciones
+public class Paises {
 
-@Referenced
+  @Id
+  
+  private String idpais;
+  
+  private String pais;
+  
+  @Embedded
+  
+  private Planetas planetas;
+  
+  @Referenced(document="Continentes",field="idcontinente)
+  
+  private Continentes continentes;
+  
+}
 
-@Embedded
+#Facade
+Las operaciones CRUD se implementan atraves de un Facade.
 
-@Ignore
+   paisesFacade.save(paises);

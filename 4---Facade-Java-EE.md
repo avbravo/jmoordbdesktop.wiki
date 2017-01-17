@@ -10,10 +10,10 @@ Para la versión Enterprise Edition de Java definimos los Facade de manera senci
 * En el constructor invocar el método super(Clase.class,basedata,"clase")
    super(Pais.class, "mydatabase", "paises");
 
-*Implementar el método getMongoClient()
+* Implementar el método getMongoClient()
 
 
-Ejemplo
+## Ejemplo
 
 iimport com.avbravo.rosterplay.entity.Paises;
 

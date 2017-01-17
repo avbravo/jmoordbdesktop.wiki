@@ -15,11 +15,7 @@ Para la versión Enterprise Edition de Java definimos los Facade de manera senci
 
 ## Ejemplo
 
-iimport com.avbravo.rosterplay.entity.Paises;
 
-import com.avbravo.rosterplay.provider.MongoClientProvider;
-
-import com.jgmongo.persistence.AbstractFacade;
 
 import com.mongodb.MongoClient;
 

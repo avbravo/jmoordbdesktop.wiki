@@ -8,6 +8,8 @@ Anotaciones:
 
 * @Id:
       Define el campo llave del documento.
+* @DateFormat:
+      Define el formato de fecha para el atributo.
 
 * @Embedded:
       Define un documento embebido y el contenido completo sera almacenado en el documento

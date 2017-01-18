@@ -20,6 +20,31 @@ Planetas{idplaneta=tierra, planeta=Tierra, fecha=Mon Jan 16 21:24:06 EST 2017}
 
 
 ## Si es un documento con @Embedded
+
+public class Continentes {
+
+    @Id
+
+    private String idcontinente;
+
+    private String continente;
+
+@Embedded
+
+private Planetas planetas;
+
+
+
+    @Override
+
+    public String toString() {
+
+        return "Continentes{" + "idcontinente=" + idcontinente + ", continente=" + continente + ", planetas=" + planetas + '}';
+
+    }
+
+  
+
 Coleccion: Continentes
 
 {
@@ -55,6 +80,7 @@ Coleccion: Continentes
             {
 
                 System.out.println(""+c.toString());
+                System.out.println("Planeta: " +c.getPlanetas().getPlaneta());
 
             }
 

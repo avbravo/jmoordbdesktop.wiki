@@ -19,7 +19,7 @@ Busca un documento en base a la clave y valor pasados.
 Planetas{idplaneta=tierra, planeta=Tierra, fecha=Mon Jan 16 21:24:06 EST 2017}
 
 
-## Si es un documento con @Embedded
+## find() con Documentos @Embedded
 
    El método find() devolvera todas las clases definidas con los valores correspondientes.
 

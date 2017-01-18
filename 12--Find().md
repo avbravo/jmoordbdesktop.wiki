@@ -68,9 +68,9 @@ Coleccion: Continentes
 
 
 
+##En el controller
 
-
-  Continentes c = continentesFacade.find("idcontinente", "am");
+            Continentes c = continentesFacade.find("idcontinente", "am");
 
             if(c == null){
 

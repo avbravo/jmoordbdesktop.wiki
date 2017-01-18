@@ -21,7 +21,7 @@ Planetas{idplaneta=tierra, planeta=Tierra, fecha=Mon Jan 16 21:24:06 EST 2017}
 
 ## Si es un documento con @Embedded
 
-public class Continentes {
+    public class Continentes {
 
     @Id
 

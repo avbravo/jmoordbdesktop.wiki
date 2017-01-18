@@ -17,3 +17,47 @@ Busca un documento en base a la clave y valor pasados.
 
 ## Salida
 Planetas{idplaneta=tierra, planeta=Tierra, fecha=Mon Jan 16 21:24:06 EST 2017}
+
+
+## Si es un documento con @Embedded
+Coleccion: Continentes
+
+{
+        "_id" : ObjectId("587ee8fdb2a08a17e1782629"),
+
+        "idcontinente" : "am",
+
+        "continente" : "America",
+
+        "planetas" : {
+
+                "idplaneta" : "tr",
+
+                "planeta" : "Tierra",
+
+                "fecha" : ISODate("2017-01-18T04:03:08.872Z")
+
+        }
+
+}
+
+
+
+
+
+  Continentes c = continentesFacade.find("idcontinente", "am");
+
+            if(c == null){
+
+                System.out.println("No hay un continente con ese codigo");
+
+            }else
+            {
+
+                System.out.println(""+c.toString());
+
+            }
+
+**Salida:**
+   
+Continentes{idcontinente=am, continente=America, planetas=Planetas{idplaneta=tr, planeta=Tierra, fecha=Tue Jan 17 23:10:49 EST 2017}}

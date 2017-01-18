@@ -1,7 +1,3 @@
-# Find()
-
-Los métodos para realizar búsquedas en los documentos son implementados mediante el AbstractFacade
-
 ## T Find(String key, Object value);
 
 Busca un documento en base a la clave y valor pasados.

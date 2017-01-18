@@ -5,12 +5,22 @@ Es un Framework para integrar MongoDB/OrientDB con las aplicaciones Java de una 
 
 Sintaxis similiar a JPA
 
-##Soporta
- Documentos embebidos mediante la anotación @Embedded
+##Soporta Anotaciones:
 
-  Documentos relacionados mediante la anotación @Referenced
+@Getter/@Setter: Generan los métodos get/set
+
+@Id: Define el campo llave del documento.
+
+@DatePattern: Define el formato de fecha para el atributo.
+
+@Embedded: Define un documento embebido y el contenido completo sera almacenado en el documento
+
+@Referenced : Define un documento que esta referenciado , y solo se almacena el valor del campo llave del documento relacionado.
+
+@Ignore: El atributo sera ignorado en el documento.
 
 #Entity
+
 @Getter
 
 @Setter

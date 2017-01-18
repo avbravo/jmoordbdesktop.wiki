@@ -42,19 +42,20 @@ public class Continentes {
 
     Planetas  p3 = planetasFacade.findById(new Document("idplaneta","jp");
    
-   List<Planetas> list = new ArrayList<>();
+    List<Planetas> list = new ArrayList<>();
  
-   list.add(p1);
+    list.add(p1);
 
-   list.add(p2);
+    list.add(p2);
 
-   list.add(p3);
+    list.add(p3);
 
   
-   continentes.setPlanetas(list);
+    continentes.setPlanetas(list);
 
-   if (continentesFacade.save(continentes)) {
-   }
+    if (continentesFacade.save(continentes)) {
+ 
+    }
 
 
 ## Documento Generado

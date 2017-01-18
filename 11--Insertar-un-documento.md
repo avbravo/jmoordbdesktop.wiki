@@ -12,7 +12,7 @@ Para insertar un documento en MongoDB mediante jmoordb, invocamos el método sav
 
            Planetas p1 = planetasFacade.find("idplaneta", "tierra");
 
-            if(p1.getIdplaneta() != null){
+            if(p1 != null){
 
                 planetasFacade.save(planetas);
 

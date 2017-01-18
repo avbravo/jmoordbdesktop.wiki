@@ -21,6 +21,8 @@ Planetas{idplaneta=tierra, planeta=Tierra, fecha=Mon Jan 16 21:24:06 EST 2017}
 
 ## Si es un documento con @Embedded
 
+   El método find() devolvera todas las clases definidas con los valores correspondientes.
+
     public class Continentes {
 
     @Id
@@ -87,3 +89,5 @@ Coleccion: Continentes
 **Salida:**
    
 Continentes{idcontinente=am, continente=America, planetas=Planetas{idplaneta=tr, planeta=Tierra, fecha=Tue Jan 17 23:10:49 EST 2017}}
+
+Planeta: Tierra

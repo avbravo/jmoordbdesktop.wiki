@@ -45,3 +45,24 @@ public class Continentes {
 
 
      continentesFacade.save(continentes);
+
+## Documento
+
+{
+
+        "_id" : ObjectId("587ec427b2a08a14f778b0f1"),
+
+        "idcontinente" : "am",
+
+        "continente" : "America",
+
+        "ciudades" : [
+
+                "Panama",
+
+                "Los Santos"
+
+        ]
+
+}
+

@@ -15,4 +15,5 @@ Busca un documento en base a la clave y valor pasados.
             }
 
 
-
+## Salida
+Planetas{idplaneta=tierra, planeta=Tierra, fecha=Mon Jan 16 21:24:06 EST 2017}

@@ -20,30 +20,28 @@ public class Continentes {
 
     private String continente;
 
-    @Referenced(documment = "Planetas",field = "idplaneta")
-
-    private List<Planetas> planetas;
-    
-       private List<String> gente;
+    private List<String> ciudades;
 
 }
 
 
 ## Controller
 
- continentes.setIdcontinente("am");
+    Continentes continentes = new Continentes();
 
-            continentes.setContinente("America");
+    continentes.setIdcontinente("am");
 
- List<String> l1 = new ArrayList<>();
-
-            l1.add("Uno");
-
-            l1.add("Dos");
-
-            l1.add("Tres");
-
-  continentes.setGente(l1);
+    continentes.setContinente("America");
 
 
-continentesFacade.save(continentes);
+     List<String> list = new ArrayList<>();
+
+            list.add("Panama");
+
+            list.add("Los Santos");
+
+
+     continentes.setGente(list);
+
+
+     continentesFacade.save(continentes);

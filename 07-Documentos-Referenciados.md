@@ -12,6 +12,8 @@ Un documento referenciado en jmoordb es un documento que guarda solo la referenc
 
 * lazy: Indica si se debe recorrer los documentos referenciados para cargar la clase Referenciada.
 
+* facade: Indicar el paquete y nombre del Facade referenciado.
+
 
 
 @Getter

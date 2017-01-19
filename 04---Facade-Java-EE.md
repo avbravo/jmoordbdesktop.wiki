@@ -7,7 +7,7 @@ Para la versión Enterprise Edition de Java definimos los Facade de manera senci
 
 *  Injectar MongoClientProvider
  
-* En el constructor invocar el método super(Clase.class,basedata,"clase")
+* En el constructor invocar el método super(Entity.class,"basedatos,"clase")
    super(Pais.class, "mydatabase", "paises");
 
 * Implementar el método getMongoClient()

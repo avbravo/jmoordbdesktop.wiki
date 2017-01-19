@@ -16,7 +16,7 @@ public class Continentes {
 
     private String continente;
 
-    @Referenced(documment = "Planetas",field = "idplaneta")
+    @Referenced(documment = "Planetas",field = "idplaneta",lazy=true, facade="com.avbravo.ejb.Planetas")
 
     private List<Planetas> planetas;
 

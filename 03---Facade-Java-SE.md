@@ -47,5 +47,11 @@ public class PaisesFacade extends AbstractFacade<Paises>{
          return mongoClient;
 
     }
-   
+
+    @Override
+
+    public Object findById(String value, String key ){
+
+       return find(value, key);
+    }
 }

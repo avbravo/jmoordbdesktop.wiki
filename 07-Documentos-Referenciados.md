@@ -13,7 +13,9 @@ Un documento referenciado en jmoordb es un documento que guarda solo la referenc
 * lazy: Indica si se debe recorrer o no los documentos en las colecciones referenciados.
    
   **false**: Indica que al buscar en una Colección buscara en la colección relacionada.
-   
+>
+   Continentes{idcontinente=oc, continente=Oceania, planetas=[**Planetas**{idplaneta=tierra, planeta=Tierra, fecha=null},** Planetas**{idplaneta=marte, planeta=Marte, fecha=null}]}
+
    **true**: Solo devolverá el valor del campo relacionado los demás atributos seran null.   
  
    >

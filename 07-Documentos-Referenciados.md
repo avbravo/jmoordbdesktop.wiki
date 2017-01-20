@@ -19,7 +19,7 @@ Un documento referenciado en jmoordb es un documento que guarda solo la referenc
    **true**: Solo devolverá el valor del campo relacionado los demás atributos seran null.   
  
    >
-Continentes{idcontinente=oc, continente=Oceania, planetas=[Planetas{idplaneta=tierra, planeta=null, fecha=null}, Planetas{idplaneta=marte, planeta=null, fecha=null}]}
+Continentes{idcontinente=oc, continente=Oceania, planetas=[**Planetas**{idplaneta=tierra, planeta=null, fecha=null}, **Planetas**{idplaneta=marte, planeta=null, fecha=null}]}
 
 
 * facade: Indicar el paquete y nombre del Facade referenciado.

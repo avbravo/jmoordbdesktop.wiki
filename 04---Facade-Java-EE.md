@@ -69,4 +69,11 @@ public class PaisesFacade extends AbstractFacade {
         return find(value, key);
     }
 
+ @Override
+     public Object findById(String value, Integer key) {
+
+        return find(value, key);
+
+    }
+
 }

@@ -3,7 +3,18 @@ Java Mapper for MongoDB and OrientDB
 
 Es un Framework para integrar MongoDB/OrientDB con las aplicaciones Java de una manera sencilla.
 
-Sintaxis similiar a JPA
+
+## Modelo
+Java Estandar Edition
+
+{ MongoDB/OrientDB } ---- [ jmoordb ] ---[ {Entity} --{ Facade } ] --<>[ {Controller } --- { View }]
+
+Java Enterprise Edition
+
+{ MongoDB/OrientDB }---- [ jmoordb ] --- [ {Java EE Server} --{ EJB } ] -[ {Entity} -- { Facade } ] --<>[ {Controller } --- { View }]
+
+
+## Sintaxis similiar a JPA
 
 ##Soporta Anotaciones:
 

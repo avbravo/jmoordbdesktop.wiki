@@ -14,7 +14,9 @@ Un documento referenciado en jmoordb es un documento que guarda solo la referenc
    
   **false**: Indica que al buscar en una Colección buscara en la colección relacionada.
 >
-   Continentes{idcontinente=oc, continente=Oceania, planetas=[**Planetas**{idplaneta=tierra, planeta=Tierra, fecha=null},**Planetas**{idplaneta=marte, planeta=Marte, fecha=null}]}
+   Continentes{idcontinente=oc, continente=Oceania, 
+              planetas=[**Planetas**{idplaneta=tierra, planeta=Tierra, fecha=null},
+                       **Planetas**{idplaneta=marte, planeta=Marte, fecha=null}]}
 
    **true**: Solo devolverá el valor del campo relacionado los demás atributos seran null.   
  

@@ -4,7 +4,7 @@ Un documento referenciado en jmoordb es un documento que guarda solo la referenc
 
 **Anotación:**
 
-@Referenced(documento="", field="",lazy="",facade="com.mypaquete.EntityFacade")
+@Referenced(documento="", field="",javatype="",lazy="",facade="com.mypaquete.EntityFacade")
 
 * document: Es el nombre del documento relacionado
 
@@ -46,7 +46,7 @@ public class Continentes {
 
     private String continente;
 
-    @Referenced(documment = "Planetas", field = "idplaneta", lazy = true,facade="com.avbravo.ejb.Planetas")
+    @Referenced(documment = "Planetas", field = "idplaneta",javatype="String", lazy = true,facade="com.avbravo.ejb.Planetas")
 
     private Planetas planetas;
 

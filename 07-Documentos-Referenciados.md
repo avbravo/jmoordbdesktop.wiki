@@ -12,9 +12,9 @@ Un documento referenciado en jmoordb es un documento que guarda solo la referenc
 
 * lazy: Indica si se debe recorrer o no los documentos en las colecciones referenciados.
    
-  ** false**. Indica que al buscar en una Colección buscara en la colección relacionada.
+  **false**: Indica que al buscar en una Colección buscara en la colección relacionada.
    
-   **true**. Solo devolverá el valor del campo relacionado los demás atributos seran null.   
+   **true**: Solo devolverá el valor del campo relacionado los demás atributos seran null.   
  
    
 

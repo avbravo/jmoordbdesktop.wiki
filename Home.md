@@ -18,17 +18,17 @@ Es un Framework para integrar MongoDB/OrientDB con las aplicaciones Java de una 
 
 ##Soporta Anotaciones:
 
-@Getter/@Setter: Generan los métodos get/set
+**@Getter/@Setter**: Generan los métodos get/set
 
-@Id: Define el campo llave del documento.
+**@Id:** Define el campo llave del documento.
 
-@DatePattern: Define el formato de fecha para el atributo.
+**@DatePattern:** Define el formato de fecha para el atributo.
 
-@Embedded: Define un documento embebido y el contenido completo sera almacenado en el documento
+**@Embedded:** Define un documento embebido y el contenido completo sera almacenado en el documento
 
-@Referenced : Define un documento que esta referenciado , y solo se almacena el valor del campo llave del documento relacionado.
+**@Referenced** : Define un documento que esta referenciado , y solo se almacena el valor del campo llave del documento relacionado.
 
-@Ignore: El atributo sera ignorado en el documento.
+**@Ignore**: El atributo sera ignorado en el documento.
 
 #Entity
 

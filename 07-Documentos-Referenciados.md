@@ -12,7 +12,7 @@ Un documento referenciado en jmoordb es un documento que guarda solo la referenc
 
 * javatype: Indica el tipo de datos de la llave primaria.
 
-   ** String**: Tipo predeterminado de la llave primaria.
+    **String**: Tipo predeterminado de la llave primaria.
 
     **Integer**: Para tipo de datos Integer de la llave primaria
 

@@ -10,7 +10,14 @@ Un documento referenciado en jmoordb es un documento que guarda solo la referenc
 
 * field: Nombre del campo llave que identifica al documento en una coleccion
 
-* lazy: Indica si se debe recorrer los documentos referenciados para cargar la clase Referenciada.
+* lazy: Indica si se debe recorrer los documentos referenciados para cargar la clase Referenciada. 
+   
+   false. Indica que al buscar en una Colección buscara en la colección relacionada.
+   
+   true. Solo devolverá el valor del campo relacionado los demás atributos seran null.   
+ 
+   
+
 
 * facade: Indicar el paquete y nombre del Facade referenciado.
 

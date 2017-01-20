@@ -5,11 +5,11 @@ Es un Framework para integrar MongoDB/OrientDB con las aplicaciones Java de una 
 
 
 ## Modelo
-Java Estandar Edition
+### Java Estandar Edition
 
 { MongoDB/OrientDB } ---- [ jmoordb ] ---[ {Entity} --{ Facade } ] --<>[ {Controller } --- { View }]
 
-Java Enterprise Edition
+### Java Enterprise Edition
 
 { MongoDB/OrientDB }---- [ jmoordb ] --- [ {Java EE Server} --{ EJB } ] -[ {Entity} -- { Facade } ] --<>[ {Controller } --- { View }]
 

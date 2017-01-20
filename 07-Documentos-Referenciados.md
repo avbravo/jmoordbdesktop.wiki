@@ -10,6 +10,12 @@ Un documento referenciado en jmoordb es un documento que guarda solo la referenc
 
 * field: Nombre del campo llave que identifica al documento en una coleccion
 
+* javatype: Indica el tipo de datos de la llave primaria.
+
+         **String**: Tipo predeterminado de la llave primaria.
+
+         **Integer**: Para tipo de datos Integer de la llave primaria
+
 * lazy: Indica si se debe recorrer o no los documentos en las colecciones referenciados.
    
   **false**: Indica que al buscar en una Colección buscara en la colección relacionada.

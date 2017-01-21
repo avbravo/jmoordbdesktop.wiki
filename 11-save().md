@@ -7,7 +7,8 @@ Boolean save(T t, Boolean... verifyID);
 
 **T t:** Representa al entity que sera guardado
 
-**Boolean... verifyID:** Es opcional si se pasa **false** indicara que no debe buscar la llave primaria en el proceso de guardar un documento, el parámetro indica a jmoordb, que el usuario realizo o no el proceso de verificación.
+**Boolean... verifyID:**
+  Es opcional su valor por defecto es true que indica al framework que realice la verificación de la integridad y no permita la duplicidad de documentos con la misma llave primaria.  Si se pasa el valor de **false** indicara que no debe buscar la llave primaria en el proceso de guardar un documento, el parámetro indica a jmoordb, que el usuario realizo o no el proceso de verificación.
 
 
 ## Ejemplo 1 : 

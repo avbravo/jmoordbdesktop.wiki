@@ -17,7 +17,7 @@ guarda. El método getException() envía el mensaje de lo ocurrido en el framewo
 
 
   >            planetas = new Planetas("tierra", "Tierra", new Date());
-            **if (planetasFacade.save(planetas)) {**
+           if (planetasFacade.save(planetas)) {
                 System.out.println("guardado planeta");
             }else{
                 System.out.println("no se guardo el planeta "+planetasFacade.getException());

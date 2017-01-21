@@ -5,6 +5,9 @@
    Cargara los datos de los atributos de la clase Continentes y del Documento embebido Planetas.
 
    Si es una lista embebida también cargara todos los documentos embebidos en la lista.
+   
+
+Ejemplo:
 
 
     public class Continentes {

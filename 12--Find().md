@@ -2,9 +2,9 @@
 ## Metodos
 **T Find(String key, Object value);**
 
-**public T find(Document document) **
+**public T find(Document document)**
 
-** public T find(String key, Integer value)**
+**public T find(String key, Integer value)**
 
 ## Ejemplo:
 **T Find(String key, Object value);**

@@ -5,6 +5,7 @@
 Se pasa un objeto de tipo entidad con el campo llave con el valor a buscar y al invocar el método findById() el framework identifica.
 
 >
+  
   Planetas planetas =new Planetas();
 
   planetas.setPlaneta("tierra");

@@ -10,7 +10,7 @@ Devuelve el documento de la colección que coincida con los parámetros de búsq
 **public T find(String key, Integer value)**
 
 ## Ejemplo:
-**T Find(String key, Object value);**
+**T find(String key, Object value);**
 
 Busca un documento en base a la clave y valor pasados.
 

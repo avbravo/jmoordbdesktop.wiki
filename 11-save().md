@@ -10,7 +10,11 @@ Boolean save(T t, Boolean... verifyID);
 **Boolean... verifyID:** Es opcional si se pasa **false** indicara que no debe buscar la llave primaria en el proceso de guardar un documento, el parámetro indica a jmoordb, que el usuario realizo o no el proceso de verificación.
 
 
-## Ejemplo 1 :
+## Ejemplo 1 : 
+
+   Verifica automáticamente que no se repita la llave primaria. Si existe un documento con esa llave no lo 
+guarda. El método getException() envía el mensaje de lo ocurrido en el framework.
+
 
   >            planetas = new Planetas("tierra", "Tierra", new Date());
             if (planetasFacade.save(planetas)) {

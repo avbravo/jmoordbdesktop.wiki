@@ -29,7 +29,7 @@ guarda. El método getException() envía el mensaje de lo ocurrido en el framewo
 El usuario verifica si existe el documento previamente mediante el método find(), el parámetro verifyID =false  se le indica al framework que al invocar el método save() no realice la verificación de llave primaria, ya que esta fue realizada por el usuario.
 
 
-    >
+   >
           Planetas    planetas = new Planetas("tierra", "Tierra", new Date());
 
            Planetas p1 = planetasFacade.find("idplaneta", "tierra");

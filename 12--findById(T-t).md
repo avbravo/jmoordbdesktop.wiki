@@ -4,6 +4,8 @@
 
 Se pasa un objeto de tipo entidad con el campo llave con el valor a buscar y al invocar el método findById() el framework identifica el campo llave y realiza la búsqueda devolviendo un objeto del mismo tipo que el Entity.
 
+## Ejemplo:
+
 >
   
   Planetas planetas =new Planetas();

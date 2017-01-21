@@ -5,6 +5,8 @@ Es un Framework para integrar MongoDB/OrientDB con las aplicaciones Java de una 
 
 
 ## Modelo
+![](https://4.bp.blogspot.com/-hMYKTnNPT6Y/WILmi8RpcDI/AAAAAAAAIJc/OWK_N1KSMyo4xISXeKoMkVATfTMcEicIACLcB/s320/modelo.png)
+
 ### Java Estandar Edition
 
 { MongoDB/OrientDB } ---- [ jmoordb ] ---[ {Entity} --{ Facade } ] --<>[ {Controller } --- { View }]

@@ -17,7 +17,7 @@ guarda. El método getException() envía el mensaje de lo ocurrido en el framewo
 
 
   >            planetas = new Planetas("tierra", "Tierra", new Date());
-            if (planetasFacade.save(planetas)) {
+            **if (planetasFacade.save(planetas)) {**
                 System.out.println("guardado planeta");
             }else{
                 System.out.println("no se guardo el planeta "+planetasFacade.getException());
@@ -25,7 +25,9 @@ guarda. El método getException() envía el mensaje de lo ocurrido en el framewo
 
 
 
-Para insertar un documento en MongoDB mediante jmoordb, invocamos el método save del facade correspondiente.
+## Ejemplo 2: 
+El usuario verifica si existe el documento previamente mediante el método find(), el parámetro verifyID =false  se le indica al framework que al invocar el método save() no realice la verificación de llave primaria, ya que esta fue realizada por el usuario.
+
 
            Planetas planetas = new Planetas();
 
@@ -35,7 +37,7 @@ Para insertar un documento en MongoDB mediante jmoordb, invocamos el método sav
 
             planetas.setFecha(new Date());
 
-           Planetas p1 = planetasFacade.find("idplaneta", "tierra");
+           Planetas p1 = planetasFacade.find("idplaneta", "marte");
 
             if(p1 != null){
 

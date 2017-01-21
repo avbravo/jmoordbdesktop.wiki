@@ -3,7 +3,7 @@
 Devuelve el documento de la colección que coincida con los parámetros de búsqueda.
 
 ## Métodos
-**T find(String key, Object value);**
+**public T find(String key, Object value);**
 
 **public T find(Document document)**
 

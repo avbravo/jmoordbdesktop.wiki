@@ -40,19 +40,19 @@ Es un Framework para integrar MongoDB/OrientDB con las aplicaciones Java de una 
 
 public class Paises {
 
-  @Id
+    @Id
   
-  private String idpais;
+    private String idpais;
   
-  private String pais;
+    private String pais;
   
-  @Embedded
+    @Embedded
   
-  private Planetas planetas;
+    private Planetas planetas;
   
-  @Referenced(document="Continentes",field="idcontinente)
+    @Referenced(document="Continentes",field="idcontinente)
   
-  private Continentes continentes;
+    private Continentes continentes;
   
 }
 

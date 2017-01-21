@@ -1,11 +1,23 @@
-# Insertar un documento
+# Save() 
+
+Para guardar documentos usamos el método save()
 
 **Sintaxis:**
 Boolean save(T t, Boolean... verifyID);
 
 **T t:** Representa al entity que sera guardado
 
-**Boolean... verifyID:** Es opcional si se pasa **false** indicara que no debe buscar la llave primaria en el proceso de guardar un documento, el parametro indica a jmoordb, que el usuario realizo el proceso de verificación.
+**Boolean... verifyID:** Es opcional si se pasa **false** indicara que no debe buscar la llave primaria en el proceso de guardar un documento, el parámetro indica a jmoordb, que el usuario realizo o no el proceso de verificación.
+
+
+## Ejemplo 1 :
+
+  >            planetas = new Planetas("tierra", "Tierra", new Date());
+            if (planetasFacade.save(planetas)) {
+                System.out.println("guardado planeta");
+            }else{
+                System.out.println("no se guardo el planeta "+planetasFacade.getException());
+            }
 
 
 

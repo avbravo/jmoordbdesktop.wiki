@@ -38,7 +38,7 @@ Estas son utilidades para el manejo de la base de datos y colecciones
 
 
 ## Crear una coleccion
-    **public Boolean createCollection(String nameCollection)**
+**public Boolean createCollection(String nameCollection)**
 
     if(facturasFacade.createCollection("facturas")){
             System.out.println("se creo la coleccion");

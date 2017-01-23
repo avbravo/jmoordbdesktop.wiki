@@ -4,7 +4,7 @@ Estas son utilidades para el manejo de la base de datos y colecciones
 
 # Obtener la lista de colecciones en la base de datos.
 
-    **public List<String> listCollecctions()**
+**public List<String> listCollecctions()**
 
 **Ejemplo:**
 

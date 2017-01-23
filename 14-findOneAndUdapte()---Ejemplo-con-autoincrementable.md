@@ -176,9 +176,18 @@ Si consultamos la colección autoincrementable, podemos comprobar que se consult
 }
 
 
+
+
+
 Si consultamos la colección facturas
 
 
+    db.facturas.find().pretty()                                                     
+    {
+        "_id" : ObjectId("58863489a6cca91a36d27b3a"),
+        "idfactura" : 1,
+        "ventas" : 5085.23
+    }
 
 
 

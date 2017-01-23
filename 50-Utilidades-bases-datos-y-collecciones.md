@@ -7,6 +7,7 @@ Estas son utilidades para el manejo de la base de datos y colecciones
     public List<String> listCollecctions()
 
 **Ejemplo:**
+
     List<String> list =facturasFacade.listCollecctions();
     if(list.isEmpty()){
       System.out.println("No hay colecciones en la base de datos");

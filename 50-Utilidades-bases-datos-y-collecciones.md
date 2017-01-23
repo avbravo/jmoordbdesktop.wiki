@@ -4,7 +4,7 @@ Estas son utilidades para el manejo de la base de datos y colecciones
 
 # Obtener la lista de colecciones en la base de datos.
 
-    public List<String> listCollecctions()
+    **public List<String> listCollecctions()**
 
 **Ejemplo:**
 
@@ -28,7 +28,7 @@ Estas son utilidades para el manejo de la base de datos y colecciones
 
 ## Verificar si existe una colección en la base de datos
 
-public Boolean existsCollection(String nameCollection)
+**public Boolean existsCollection(String nameCollection)**
 
         if(facturasFacade.existsCollection("continentes")){
             System.out.println("Existe la coleccion");

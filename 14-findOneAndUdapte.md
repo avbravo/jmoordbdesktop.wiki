@@ -36,10 +36,14 @@ Otra firma del método recibe un documento para la búsqueda
 
 
 Existe una colección de documentos donde se maneja un campo entero que funcionara como autoincrementable:  
-Agenda{"Id":1,"evento":"A"},{"Id":2,"evento":"B"},{"Id":3,"evento":"C"}
+Agenda{"Id":1,"evento":"A"},
+      {"Id":2,"evento":"B"},
+      {"Id":3,"evento":"C"}
 Si se elimina el evento 3, 
 
-Agenda{"Id":1,"evento":"A"},{"Id":2,"evento":"B"}
+Agenda {"Id":1,"evento":"A"},
+       {"Id":2,"evento":"B"}
+
 Cuando se desee insertar un documento  con el {"evento":"D"}, se pueden producir algunas situaciones
 
 **1. Utilizar la función count() **para conocer la cantidad de documentos que tiene la colección, este devolverá 2 y al sumarle 1 tendrá el valor de 3, que ya fue usado para el {"evento":"C"}. 

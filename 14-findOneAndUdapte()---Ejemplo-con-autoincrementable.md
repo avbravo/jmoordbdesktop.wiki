@@ -168,12 +168,12 @@ En el ejemplo lo inicializamos en 0.
 
 Si consultamos la colección autoincrementable, podemos comprobar que se consulto el documento facturas y automáticamente se incremento en uno el valor del contador.
 
- db.autoincrementable.find().pretty()                                                            
-{
+    db.autoincrementable.find().pretty()                                                            
+    {
         "_id" : ObjectId("58861fdba6cca9146fbb2039"),
         "documento" : "facturas",
-        "contador" : 1
-}
+        "contador" : 1   
+    }
 
 
 

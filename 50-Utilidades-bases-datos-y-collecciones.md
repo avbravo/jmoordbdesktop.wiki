@@ -36,3 +36,12 @@ Estas son utilidades para el manejo de la base de datos y colecciones
             System.out.println("no existe la coleccion");
         }
 
+
+## Crear una coleccion
+    ** public Boolean createCollection(String nameCollection)**
+
+    if(facturasFacade.createCollection("facturas")){
+            System.out.println("se creo la coleccion");
+        }else{
+            System.out.println("no se pudo crear la coleccion "+facturasFacade.getException());
+        }

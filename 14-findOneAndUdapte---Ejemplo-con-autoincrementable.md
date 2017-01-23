@@ -112,10 +112,10 @@ y este se asigna al id de la colección Agenda
 
 
 **Código en Java:**
->
+
     Autoincrementable autoincrementable = new Autoincrementable();
  
-    autoincrementable=autoincrementableFacade.findOneAndUpdate("Documento", "Agenda", "Valor");**
+    autoincrementable=autoincrementableFacade.findOneAndUpdate("Documento", "Agenda", "Valor");
 
     agenda.setIdagenda(autoincrementable.getValor());
 

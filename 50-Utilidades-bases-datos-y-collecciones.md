@@ -45,3 +45,33 @@ Estas son utilidades para el manejo de la base de datos y colecciones
         }else{
             System.out.println("no se pudo crear la coleccion "+facturasFacade.getException());
         }
+
+
+## Eliminar una colección
+
+**public Boolean drop()**
+
+ Elimina la colección actual indicada en el facade.
+
+**Ejemplo 1:**
+
+          if(facturasFacade.drop()){
+              System.out.println("se elimino facturas");
+          }else{
+              System.out.println("no se elimino la coleccion facturas "+facturasFacade.getException());
+             
+          }
+
+
+**public Boolean drop(String collection)**
+
+Elimina la coleccion que se indique en el parametro
+
+**Ejemplo 2:**
+
+         if(facturasFacade.drop("facturas")){
+              System.out.println("se elimino facturas");
+          }else{
+              System.out.println("no se elimino la coleccion facturas "+facturasFacade.getException());
+             
+          }

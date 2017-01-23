@@ -81,6 +81,8 @@ Al insertarlo quedaría de la siguiente manera:
 
 ## Utilizando findOneAndUpdate()
 
+## Ejemplo 1: Autoincrementable almacenado en un documento de control
+
 1- Crear una colección para que lleve el contador de los documentos y sus id que se usan en otras colecciones. 
 
     @Getter

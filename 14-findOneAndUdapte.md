@@ -1,8 +1,8 @@
-findOneAndUpdate
+# findOneAndUpdate
 
-Muchas veces necesitamos incrementar el valor de un campo y retornarlo, por ejemplo para Autoincrementable
+Muchas veces necesitamos incrementar el valor de un campo y retornarlo, por ejemplo para autoincrementable
 
-Documentación de referencia
+**Documentación de referencia**
 
 [https://docs.mongodb.com/v3.2/reference/method/db.collection.findOneAndUpdate/](https://docs.mongodb.com/v3.2/reference/method/db.collection.findOneAndUpdate/)
 
@@ -21,7 +21,7 @@ Documentación de referencia
 **incremento**: Opcional si no se pasa ningún valor incrementa en uno el campo
 
 
-Otra firma del método recibe un documento para la busqueda
+Otra firma del método recibe un documento para la búsqueda
 
 **public T findOneAndUpdate(Document doc, String field, Integer... incremento)**
 

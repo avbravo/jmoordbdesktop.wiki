@@ -50,7 +50,8 @@ public class Paises {
   
     private Planetas planetas;
   
-    @Referenced(document="Continentes",field="idcontinente)
+     @Referenced(document="Continentes", field="idcontinente",javatype="String",lazy=false,facade="com.avbravo·ejb.ContinentesFacade")
+
   
     private Continentes continentes;
   

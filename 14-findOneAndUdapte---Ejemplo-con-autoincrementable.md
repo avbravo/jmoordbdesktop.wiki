@@ -37,7 +37,7 @@ Otra firma del método recibe un documento para la búsqueda
 
 Existe una colección de documentos donde se maneja un campo entero que funcionara como autoincrementable:  
 
-Agenda
+**Agenda**
       {"Id":1,"evento":"A"},
 
       {"Id":2,"evento":"B"},
@@ -46,7 +46,7 @@ Agenda
 
 Si se elimina el evento 3, 
 
-Agenda
+**Agenda**
        {"Id":1,"evento":"A"},
   
        {"Id":2,"evento":"B"}
@@ -59,16 +59,31 @@ Al insertarlo quedaría de la siguiente manera:
 
 **2. Si buscamos el ultimo documento de la colección** {"Id":2,"evento":"B"} , el valor del id es 2 al sumarle 1 quedara en 3, por lo tanto al insertar el evento {"evento":"D"} a la colección este tendria el valor de 3 para el id y este ya fue usado en el {"evento" :"C"}.
 Al insertarlo quedaría de la siguiente manera:
-**Agenda{"Id":1,"evento":"A"},{"Id":2,"evento":"B"},{"Id":3,"evento":"D"}**
+
+**Agenda**
+        {"Id":1,"evento":"A"},
+
+        {"Id":2,"evento":"B"},
+        
+        {"Id":3,"evento":"D"}
 
 
 **## Utilizando findOneAndUpdate()**
 
 1- Crear una colección para que lleve el contador de los documentos y sus id que se usan en otras colecciones. Autoincrementable{"Documento":"Agenda","Valor":1}
-De esta manera en la colección Agenda utilizara el valor que devuelva el campo valor de la colección Autoincrementable.
-El metodo findOneAndUpdate() busca el documento que cumpla la condición y realiza el incremento automático y devuelve el documento actualizado.
-findOneAndUpdate("Documento", "Agenda", "Valor"); // incrementa en 1 el campo Valor
-findOneAndUpdate("Documento", "Agenda", "Valor",8); // incrementa en 8 el campo Valor, le podemos indicar el valor que deseamos de incremento
+De esta manera en la colección Agenda utilizara el valor que devuelva el campo valor de la colección 
+
+**Autoincrementable.**
+
+El método findOneAndUpdate() busca el documento que cumpla la condición y realiza el incremento automático y devuelve el documento actualizado.
+
+// incrementa en 1 el campo Valor
+
+findOneAndUpdate("Documento", "Agenda", "Valor"); 
+
+// incrementa en 8 el campo Valor, le podemos indicar el valor que deseamos de incremento
+
+findOneAndUpdate("Documento", "Agenda", "Valor",8); 
 
 **Al insertarlo quedaría de la siguiente manera:**
 

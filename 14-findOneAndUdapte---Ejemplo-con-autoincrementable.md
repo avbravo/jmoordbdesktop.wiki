@@ -83,6 +83,32 @@ Al insertarlo quedaría de la siguiente manera:
 
 ## Ejemplo 1: Autoincrementable almacenado en un documento de control
 
+Contamos con una coleccion para almacenar facturas, y el atributo idfactura debe incrementarse automaticamente.
+
+   @Getter
+   @Setter
+   public class Facturas {
+
+      @Id
+      private Integer idfactura;
+      private Double ventas;
+
+      public Facturas() {
+      }
+
+      public Facturas(Integer idfactura, Double ventas) {
+          this.idfactura = idfactura;
+         this.ventas = ventas;
+      }
+
+     @Override
+      public String toString() {
+          return "Facturas{" + "idfactura=" + idfactura + ", ventas=" + ventas + '}';
+      }
+
+     }
+
+
 1- Crear una colección para que lleve el contador de los documentos y sus id que se usan en otras colecciones. 
 
 **Definir el entity: Autoincrementable**

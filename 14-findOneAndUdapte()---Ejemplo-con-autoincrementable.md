@@ -143,7 +143,7 @@ En el ejemplo lo inicializamos en 0.
 
 **Guardar una factura**
 
-  public void guardarFactura() {
+      public void guardarFactura() {
         try {
             Autoincrementable autoincrementable = new Autoincrementable();
             autoincrementable = autoincrementableFacade.findOneAndUpdate("documento", "facturas", "contador");

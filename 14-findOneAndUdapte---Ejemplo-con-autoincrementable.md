@@ -85,9 +85,9 @@ Al insertarlo quedaría de la siguiente manera:
 
 Contamos con una coleccion para almacenar facturas, y el atributo idfactura debe incrementarse automaticamente.
 
-   @Getter
-   @Setter
-   public class Facturas {
+      @Getter
+      @Setter
+      public class Facturas {
 
       @Id
       private Integer idfactura;

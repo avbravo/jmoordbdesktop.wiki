@@ -9,12 +9,12 @@ Muchas veces necesitamos incrementar el valor de un campo y retornarlo, por ejem
 
 ## Implementaremos el método  
 
- **public T findOneAndUpdate(String key, String value,String field,Integer... incremento)**
+    public T findOneAndUpdate(String key, String value,String field,Integer... incremento)
 
 
- **public T findOneAndUpdate(Document doc, String field, Integer... incremento)**
+    public T findOneAndUpdate(Document doc, String field, Integer... incremento)
 
- **public T findOneAndUpdate(Document doc, Document inc, Integer... incremento)**
+    public T findOneAndUpdate(Document doc, Document inc, Integer... incremento)
 
  
 **Key** : es el campo a buscar

@@ -75,3 +75,8 @@ Elimina la coleccion que se indique en el parametro
               System.out.println("no se elimino la coleccion facturas "+facturasFacade.getException());
              
           }
+
+## Eliminar la base de datos y las colecciones que tiene
+public Boolean dropDatabase()
+
+ 

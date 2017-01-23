@@ -137,7 +137,7 @@ Contamos con una coleccion para almacenar facturas, y el atributo idfactura debe
 
 **Crear el facade**
 
-public class AutoincrementableFacade extends AbstractFacade<Autoincrementable>{
+public class AutoincrementableFacade extends AbstractFacade < Autoincrementable > {
 
     public AutoincrementableFacade( ){
         super(Autoincrementable.class, "fantasy", "autoincrementable");

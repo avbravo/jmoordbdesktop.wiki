@@ -145,9 +145,12 @@ En el ejemplo lo inicializamos en 0.
 
       public void guardarFactura() {
         try {
+            //Busca el contador de facturas, lo incrementa en uno  y devuelve el objeto.
             Autoincrementable autoincrementable = new Autoincrementable();
             autoincrementable = autoincrementableFacade.findOneAndUpdate("documento", "facturas", "contador");
             Integer id = autoincrementable.getContador();
+            
+           //Guarda la factura
             Facturas facturas = new Facturas();
             facturas.setIdfactura(id);
             facturas.setVentas(5085.23);

@@ -36,13 +36,19 @@ Otra firma del método recibe un documento para la búsqueda
 
 
 Existe una colección de documentos donde se maneja un campo entero que funcionara como autoincrementable:  
->
-Agenda{"Id":1,"evento":"A"},
+
+Agenda
+      {"Id":1,"evento":"A"},
+
       {"Id":2,"evento":"B"},
+
       {"Id":3,"evento":"C"}
+
 Si se elimina el evento 3, 
 
-Agenda {"Id":1,"evento":"A"},
+Agenda
+       {"Id":1,"evento":"A"},
+  
        {"Id":2,"evento":"B"}
 
 Cuando se desee insertar un documento  con el {"evento":"D"}, se pueden producir algunas situaciones

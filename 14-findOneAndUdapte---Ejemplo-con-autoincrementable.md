@@ -85,18 +85,56 @@ Al insertarlo quedaría de la siguiente manera:
 
 1- Crear una colección para que lleve el contador de los documentos y sus id que se usan en otras colecciones. 
 
+**Definir el entity: Autoincrementable**
+
     @Getter
     @Setter
     public class Autoincrementable {
       @Id
       private String documento;
       private Integer contador;
+      public Autoincrementable() {
+      }
 
+     public Autoincrementable(String documento, Integer contador) {
+        this.documento = documento;
+        this.contador = contador;
+     }
       @Override
       public String toString() {
           return "Autoincrementable{" + "documento=" + documento + ", contador=" + contador + '}';
       }
     }
+
+**Crear el facade**
+
+public class AutoincrementableFacade extends AbstractFacade<Autoincrementable>{
+
+    public AutoincrementableFacade( ){
+        super(Autoincrementable.class, "fantasy", "autoincrementable");
+    }
+
+    @Override
+    protected MongoClient getMongoClient() {
+         MongoClient mongoClient = new MongoClient();
+         return mongoClient;
+    }
+ @Override
+    public Object findById(String key, String value) {
+       return find(key,value);
+    }
+
+    @Override
+    public Object findById(String key, Integer value) {
+        return find(key,value);
+    }
+}
+
+
+**En el Controller **
+
+   Debemos inicializar el documento Autoincrementable, donde le indicamos el nombre del documento y el contador iniciar para llevar el control. Todos los documentos que se desee controlar su autoincrementable deben ser almacenados aquí.
+
 
 Autoincrementable
 {"documento":"agenda","contador":1}

@@ -82,7 +82,22 @@ Al insertarlo quedaría de la siguiente manera:
 ## Utilizando findOneAndUpdate()
 
 1- Crear una colección para que lleve el contador de los documentos y sus id que se usan en otras colecciones. 
-Autoincrementable{"Documento":"Agenda","Valor":1}
+
+    @Getter
+    @Setter
+    public class Autoincrementable {
+      @Id
+      private String documento;
+      private Integer contador;
+
+      @Override
+      public String toString() {
+          return "Autoincrementable{" + "documento=" + documento + ", contador=" + contador + '}';
+      }
+    }
+
+Autoincrementable
+{"documento":"agenda","contador":1}
 
 De esta manera en la colección Agenda utilizara el valor que devuelva el campo valor de la colección 
 

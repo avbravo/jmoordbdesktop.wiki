@@ -110,13 +110,14 @@ y este se asigna al id de la colección Agenda
 
          {"Id":4,"evento":"D"}**
 
+
 **Código en Java:**
+>
+    Autoincrementable autoincrementable = new Autoincrementable();
+ 
+    autoincrementable=autoincrementableFacade.findOneAndUpdate("Documento", "Agenda", "Valor");**
 
-**Autoincrementable autoincrementable = new Autoincrementable();**
-
-**autoincrementable=autoincrementableFacade.findOneAndUpdate("Documento", "Agenda", "Valor");**
-
-**agenda.setIdagenda(autoincrementable.getValor());**
+    agenda.setIdagenda(autoincrementable.getValor());
 
 
 ![](https://1.bp.blogspot.com/-jOnDAaDLCMA/WG5uYnHBeLI/AAAAAAAAIEY/7yR6v8NgxigFzlhkQZX1M38BOzD1qiIjwCLcB/s320/b.png)

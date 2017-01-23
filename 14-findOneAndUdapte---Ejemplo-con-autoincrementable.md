@@ -55,9 +55,20 @@ Cuando se desee insertar un documento  con el {"evento":"D"}, se pueden producir
 
 **1. Utilizar la función count() **para conocer la cantidad de documentos que tiene la colección, este devolverá 2 y al sumarle 1 tendrá el valor de 3, que ya fue usado para el {"evento":"C"}. 
 Al insertarlo quedaría de la siguiente manera:
-**Agenda{"Id":1,"evento":"A"},{"Id":2,"evento":"B"},{"Id":3,"evento":"D"}**
 
-**2. Si buscamos el ultimo documento de la colección** {"Id":2,"evento":"B"} , el valor del id es 2 al sumarle 1 quedara en 3, por lo tanto al insertar el evento {"evento":"D"} a la colección este tendria el valor de 3 para el id y este ya fue usado en el {"evento" :"C"}.
+
+**Agenda**
+
+       {"Id":1,"evento":"A"},
+
+       {"Id":2,"evento":"B"},
+
+        {"Id":3,"evento":"D"}
+
+**2. Si buscamos el ultimo documento de la colección** 
+      {"Id":2,"evento":"B"} , el valor del id es 2 al sumarle 1 quedara en 3, por lo tanto al insertar el evento {"evento":"D"} a la colección este tendría el valor de 3 para el id y este ya fue usado en el       
+      {"evento" :"C"}.
+
 Al insertarlo quedaría de la siguiente manera:
 
 **Agenda**
@@ -91,7 +102,13 @@ Incrementa el campo valor y devuelve el documento actualizado
  **Autoincrementable{"Documento":"Agenda","Valor":4}**
 
 y este se asigna al id de la colección Agenda
-**Agenda{"Id":1,"evento":"A"},{"Id":2,"evento":"B"},{"Id":4,"evento":"D"}**
+   Agenda
+          
+         {"Id":1,"evento":"A"}
+         
+         {"Id":2,"evento":"B"}
+
+         {"Id":4,"evento":"D"}**
 
 **Código en Java:**
 

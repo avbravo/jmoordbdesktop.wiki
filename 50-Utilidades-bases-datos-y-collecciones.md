@@ -16,3 +16,23 @@ Estas son utilidades para el manejo de la base de datos y colecciones
           System.out.println("coleccion: "+s);
          });
     }
+
+**Salida**
+
+    coleccion continentes
+    coleccion provincias
+    coleccion autoincrementable
+    coleccion paises
+    coleccion planetas
+
+
+## Verificar si existe una colección en la base de datos
+
+public Boolean existsCollection(String nameCollection)
+
+        if(facturasFacade.existsCollection("continentes")){
+            System.out.println("Existe la coleccion");
+        }else{
+            System.out.println("no existe la coleccion");
+        }
+

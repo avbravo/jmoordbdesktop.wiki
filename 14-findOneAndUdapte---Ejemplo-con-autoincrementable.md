@@ -11,6 +11,11 @@ Muchas veces necesitamos incrementar el valor de un campo y retornarlo, por ejem
 
  **public T findOneAndUpdate(String key, String value,String field,Integer... incremento)**
 
+
+ **public T findOneAndUpdate(Document doc, String field, Integer... incremento)**
+
+ **public T findOneAndUpdate(Document doc, Document inc, Integer... incremento)**
+
  
 **Key** : es el campo a buscar
 
@@ -21,9 +26,7 @@ Muchas veces necesitamos incrementar el valor de un campo y retornarlo, por ejem
 **incremento**: Opcional si no se pasa ningún valor incrementa en uno el campo
 
 
-Otra firma del método recibe un documento para la búsqueda
 
-**public T findOneAndUpdate(Document doc, String field, Integer... incremento)**
 
 
 
@@ -157,13 +160,40 @@ public class AutoincrementableFacade extends AbstractFacade<Autoincrementable>{
 }
 
 
-**En el Controller **
+**En el Controller**
 
    Debemos inicializar el documento Autoincrementable, donde le indicamos el nombre del documento y el contador iniciar para llevar el control. Todos los documentos que se desee controlar su autoincrementable deben ser almacenados aquí.
+En el ejemplo lo inicializamos en 0.
+
+       public void iniciarAutoicrementable(){
+        try {
+            Autoincrementable autoincrementable = new Autoincrementable("facturas", 0);
+            if(autoincrementableFacade.save(autoincrementable)){
+                  System.out.println("guardado "); 
+            }else{
+                System.out.println("no se guardo "+autoincrementableFacade.getException());
+            }
+            
+            
+        } catch (Exception e) {
+            System.out.println("iniciarAutoincrementable() "+e.getLocalizedMessage());
+           
+        }
+    }
+
+**Si consultamos el documento**
+
+ db.autoincrementable.find().pretty()                                            
+{
+        "_id" : ObjectId("58861fdba6cca9146fbb2039"),
+        "documento" : "facturas",
+        "contador" : 0
+}
 
 
-Autoincrementable
-{"documento":"agenda","contador":1}
+Guardar una factura
+
+
 
 De esta manera en la colección Agenda utilizara el valor que devuelva el campo valor de la colección 
 

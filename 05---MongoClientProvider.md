@@ -38,7 +38,11 @@ public class MongoClientProvider {
 	@PostConstruct
 	public void init() {
             try {
-                mongoClient = new MongoClient();
+              String database, String username, String password;
+             char[] charArray = password.toCharArray();
+              MongoCredential credential = MongoCredential.createCredential(username, database, charArray);
+             MongoClient mongoClient = new MongoClient(new ServerAddress("localhost",27017), Arrays.asList(credential));
+              //  mongoClient = new MongoClient();
             } catch (Exception e) {
                 JSFUtil.addErrorMessage("init() "+e.getLocalizedMessage());
             }

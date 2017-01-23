@@ -90,7 +90,7 @@ Contamos con una coleccion para almacenar facturas, y el atributo idfactura debe
 public class AutoincrementableFacade extends AbstractFacade < Autoincrementable > {
 
     public AutoincrementableFacade( ){
-        super(Autoincrementable.class, "fantasy", "autoincrementable");
+        super(Autoincrementable.class, "mydatabase", "autoincrementable");
     }
 
     @Override

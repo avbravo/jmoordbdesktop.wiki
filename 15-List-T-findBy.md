@@ -62,5 +62,9 @@ Proporciona métodos para realizar consultas y devolver una lista de objetos.
 
   Se especifica coleccion.atributo
 
-  List< Paises > list =paisesFacade.findBy(new Document("planetas.idplaneta", "marte"));
+  List< Paises > list =paisesFacade.findBy(new Document("continentes.continente", "Tierra"));
 
+
+**Buscar referenciados**
+
+     List< Paises > list =paisesFacade.findBy(new Document("idcontinente","am");

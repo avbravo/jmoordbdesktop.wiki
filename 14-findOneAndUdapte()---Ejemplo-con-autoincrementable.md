@@ -87,27 +87,13 @@ Contamos con una coleccion para almacenar facturas, y el atributo idfactura debe
 
 **Crear el facade**
 
-public class AutoincrementableFacade extends AbstractFacade < Autoincrementable > {
+Siga los pasos para crear un facade para Java Standar Edition
+<https://github.com/avbravo/jmoordb/wiki/02---Facade-Java-SE>
 
-    public AutoincrementableFacade( ){
-        super(Autoincrementable.class, "mydatabase", "autoincrementable");
-    }
+o facade para Java Enterprise Edition
 
-    @Override
-    protected MongoClient getMongoClient() {
-         MongoClient mongoClient = new MongoClient();
-         return mongoClient;
-    }
- @Override
-    public Object findById(String key, String value) {
-       return find(key,value);
-    }
+<https://github.com/avbravo/jmoordb/wiki/05---Facade-Java-EE>
 
-    @Override
-    public Object findById(String key, Integer value) {
-        return find(key,value);
-    }
-}
 
 
 **En el Controller**

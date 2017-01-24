@@ -3,13 +3,13 @@
 Gestiona la conexión con MongoDB, donde especificamos el host, puerto, usuario y password.
 
 
-import com.mongodb.MongoClient;
+   import com.mongodb.MongoClient;
 
-/**
- *
- * @author avbravo
- */
-public class MongoClientProvider {
+    /**
+    *
+   * @author avbravo
+   */
+    public class MongoClientProvider {
 
     private MongoClient mongoClient = null;
 

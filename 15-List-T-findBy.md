@@ -7,7 +7,6 @@ Proporciona métodos para realizar consultas y devolver una lista de objetos.
 
    public List< T > findBy(String key, Object value, Document... docSort)
 
-   public List< T > findBy(Bson filter, Document... docSort)
 
 
    Document doc representa al Documento a buscar. 

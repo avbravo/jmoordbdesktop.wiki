@@ -55,3 +55,12 @@ Proporciona métodos para realizar consultas y devolver una lista de objetos.
 **Busca en el documento los que la población sea igual a 800**
 
     List< Paises > list =paisesFacade.findBy(new Document("poblacion", new Document("$eq", 800) );
+
+
+
+**Buscar embebidos**
+
+  Se especifica coleccion.atributo
+
+  List< Paises > list =paisesFacade.findBy(new Document("planetas.idplaneta", "marte"));
+

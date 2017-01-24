@@ -26,21 +26,16 @@ Gestiona la conexión con MongoDB, donde especificamos el host, puerto, usuario 
 
              */
 
-//             String database = "";
-
-//            String username = "";
-
-//            String password = "";
-
-//            String host = "localhost";
-
-//            int port = 27017;
-
-//            char[] charArray = password.toCharArray();
-
-//            MongoCredential credential = MongoCredential.createCredential(username, database, charArray);
-
-//            mongoClient = new MongoClient(new ServerAddress(host, port), Arrays.asList(credential));
+              /*
+             String database = "";
+            String username = "";
+            String password = "";
+            String host = "localhost";
+            int port = 27017;
+            char[] charArray = password.toCharArray();
+            MongoCredential credential = MongoCredential.createCredential(username, database, charArray);
+            mongoClient = new MongoClient(new ServerAddress(host, port), Arrays.asList(credential));
+             */
 
             
         } catch (Exception e) {

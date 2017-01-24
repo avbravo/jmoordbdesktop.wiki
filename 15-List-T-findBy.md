@@ -44,7 +44,7 @@ Proporciona métodos para realizar consultas y devolver una lista de objetos.
 
 **Busca en el documento los que la población sea mayor de 500 ordenado por Pais**
 
-    List< Paises > list =paisesFacade.findBy(new Document(“poblacion”, new Document("$gt", 500) ,new Document("Pais",1));
+    List< Paises > list =paisesFacade.findBy(new Document(“poblacion”, new Document("$gt", 500) ,new Document("pais",1));
 
 
 **Busca en el documento los que la población sea menor de 200**

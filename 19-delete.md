@@ -5,6 +5,8 @@
 
 ## Delete
 
+Se utiliza para eliminar los documentos de la colección.
+
 ## Métodos
 **Elimina un documento de una colección**
 

@@ -15,6 +15,7 @@ Se utiliza para eliminar los documentos de la colección.
          public Boolean delete(Document doc)
 
 **Elimina muchos documentos de una colección**
+
      public Integer deleteMany(String key, Object value)
 
       public Integer deleteMany(Document doc)

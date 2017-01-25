@@ -50,4 +50,3 @@ Se utiliza para eliminar los documentos de la colección.
  
       paisesFacade.deleteAll();
    
-    <span style="color:blue">some *blue* text</span>.

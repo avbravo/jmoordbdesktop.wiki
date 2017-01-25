@@ -7,8 +7,9 @@
        public Boolean delete(Document doc)
 
 **Elimina muchos documentos de una colección**
-    
-    public Integer deleteMany(Document doc)
+     public Integer deleteMany(String key, Object value)
+
+      public Integer deleteMany(Document doc)
 
 **Elimina todos los documentos de una colección**
 
@@ -17,4 +18,27 @@
 
 ## Ejemplos
 
+**Elimina un documento**
+    
+       paisesFacade.delete("idpais",paises.getIdpais());
+
+**Elimina un documento**
+    
+        paisesFacade.delete(new Document("idpais",paises.getIdpais()));
+
+
+**Elimina múltiples documentos de una colección
+ 
+      paisesFacade.deleteMany("idpais",paises.getIdpais());
+
+
+**Elimina múltiples  documentos de una colección
+ 
+      paisesFacade.deleteMany(new Document("idpais",paises.getIdpais()));
+
+
+**Elimina todos los documentos de una colección
+ 
+      paisesFacade.deleteAll();
    
+    

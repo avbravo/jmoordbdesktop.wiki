@@ -4,4 +4,9 @@
 
    Convierte un objeto a documento.
 
+**Ejemplo**
+
+      Document doc =paisesFacade.toDocument(paises);
+
+
 

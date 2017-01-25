@@ -27,18 +27,18 @@
         paisesFacade.delete(new Document("idpais",paises.getIdpais()));
 
 
-**Elimina múltiples documentos de una colección
+**Elimina múltiples documentos de una colección**
  
       paisesFacade.deleteMany("idpais",paises.getIdpais());
 
 
-**Elimina múltiples  documentos de una colección
+**Elimina múltiples  documentos de una colección**
  
       paisesFacade.deleteMany(new Document("idpais",paises.getIdpais()));
 
 
-**Elimina todos los documentos de una colección
+**Elimina todos los documentos de una colección**
  
       paisesFacade.deleteAll();
    
-    
+    <span style="color:blue">some *blue* text</span>.

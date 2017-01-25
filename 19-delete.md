@@ -1,10 +1,16 @@
+# Delete
+1. [Delete](#delete)
+2. [Métodos](#métodos)
+3. [Ejemplos](#ejemplos)
+
 ## Delete
 
+## Métodos
 **Elimina un documento de una colección**
 
         public Boolean delete(String key, Object value)
        
-       public Boolean delete(Document doc)
+         public Boolean delete(Document doc)
 
 **Elimina muchos documentos de una colección**
      public Integer deleteMany(String key, Object value)

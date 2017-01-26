@@ -60,4 +60,7 @@ public class Paises {
 #Facade
 Las operaciones CRUD se implementan atraves de un Facade.
 
-   paisesFacade.save(paises);
+  paisesFacade.save(paises);
+
+
+jmoordb Documentacion y Libro <https://www.gitbook.com/book/avbravo/jmoordb/details> 
